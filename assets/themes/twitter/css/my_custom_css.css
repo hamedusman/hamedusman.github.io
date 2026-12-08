@@ -313,15 +313,3 @@ tr:nth-child(odd) {
   background-color: #F0F0F0;
 }
 /* Course plan table ends here...*/
-
-/* Fix cv alignment so it matches the page title */
-.container-narrow {
-    margin-left: 0 !important;
-    padding-left: 0 !important;
-}
-
-.container-narrow .content {
-    margin-left: 0 !important;
-    padding-left: 0 !important;
-}
-/* Navigation bar ends here...*/
