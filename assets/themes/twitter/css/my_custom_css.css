@@ -175,9 +175,10 @@ ul {
 }
 
 .hover-underline-animation {
-  font-size: 18px;
+  /*font-size: 22px;*/
+  font-weight: lighter;
   position: relative;
-  color: #777777; /* To change the color of text with hover-underline-animation */
+  /*color:#777; To change the color of text with hover-underline-animation */
 }
 
 .hover-underline-animation:after {
