@@ -5,8 +5,11 @@
 
 /* Custom container */
 .container-narrow {
-  margin: 0 auto;
-  max-width: 862px;
+  margin: 0;
+  max-width:100%;
+  padding-left:0;
+  padding-right:0
+  /*max-width: 862px;*/
   /*min-width: 375px;*/ }
 
 .container-narrow > hr {
