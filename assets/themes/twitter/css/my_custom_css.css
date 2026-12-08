@@ -21,8 +21,6 @@ a {
 
 /* Style for the main title */
 .brand { /* The title "Hamed Usman" has the class "brand" */
-  font-size: 5em;
-  font-weight: bold;
 }
 
 /* Solid border */
