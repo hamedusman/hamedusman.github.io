@@ -5,9 +5,7 @@
 
 /* Custom container */
 .container-narrow {
-  margin: 0;
-  padding-left:0;
-  padding-right:0
+  margin: 0 auto;
   max-width: 862px;
   /*min-width: 375px;*/ }
 
