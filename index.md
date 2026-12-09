@@ -10,8 +10,9 @@ keywords: hanedusman, hamed usman, hamed, usman, operations management, supply c
   <img src="../assets/hamedusman.svg" width="60" height="60">
  </div>
   <div class="mytxt">Hamed Usman
-   <br>CSSGB <img src="../assets/linkedin.svg" width="20" height="20"> <img src="../assets/strava.svg" width="20" height="20">
-   <br>hamedusman@live.com  
+                    <br>usmanh@slu.edu
+                    <br>LinkedIn<img src="../assets/linkedin.svg" width="20" height="20"> Strava<img src="../assets/strava.svg" width="20" height="20">
+ 
   </div>
 </div>
 
