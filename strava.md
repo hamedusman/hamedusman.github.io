@@ -58,7 +58,13 @@ STRAVA - Best Efforts (400m - 30K)
     <td>30K</td>
     <td>02:27:43</td>
   </tr>
+  <tr>
+    <td>Full-Marathon</td>
+    <td>00:00:00</td>
+  </tr>
 </table>
+
+<hr class="solid">
 
 STRAVA - My Activities (selected)
 <div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="21248627438" data-style="standard" data-from-embed="false" data-token="cAVR1djDnmtSzDVoOlLc3H8Yk6B3Hb4tCjONUEHfBvc"></div><script src="https://strava-embeds.com/embed.js"></script>
