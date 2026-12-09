@@ -1,6 +1,6 @@
 ---
 layout: frontpage
-title: Hamed Usman
+title: Strava - Hamed Usman
 description: Hamed Usman teaches supply chain management at a university and enjoys recreational running, hiking, swimming, and cycling.. 
 keywords: hanedusman, hamed usman, hamed, usman, operations management, supply chain management, logistics, scm
 ---
