@@ -42,6 +42,10 @@ a img {
     border: solid 0px white;
 }
 
+.imgicon {
+  float: right;
+}
+
 #hu {
   display: block;
   margin-top: 0px;
