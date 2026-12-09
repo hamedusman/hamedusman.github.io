@@ -6,7 +6,7 @@
 /* Custom container */
 .container-narrow {
   margin: 0 auto;
-  max-width: 862px;
+  max-width: 800px;
   /*min-width: 375px;*/ }
 
 .container-narrow > hr {
