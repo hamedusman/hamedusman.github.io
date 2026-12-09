@@ -4,7 +4,8 @@ title: Hamed Usman - Academic & Researcher
 description: Hamed Usman is an instructor of operations and supply chain management at a university. 
 keywords: hanedusman, hamed usman, hamed, usman, operations management, supply chain management, logistics, scm
 ---
-<div class="headline">Hello! I am an instructor of operations and supply chain management at Bahria University, E-8 Campus, Islamabad, PK. I am also a recreational runner who sometimes does hiking, swimming, and cycling.</div>
+<div class="headline">Hello! I am a university instructor specializing in Operations and Supply Chain Management, with a passion for recreational running, hiking, swimming, and cycling.
+</div>
 <div class="imgntxt">
  <div class="myimg">
   <img src="../assets/hamedusman.svg" width="60" height="60">
