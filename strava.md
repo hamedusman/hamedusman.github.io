@@ -18,5 +18,5 @@ keywords: hanedusman, hamed usman, hamed, usman, operations management, supply c
 
 <hr class="solid">
 
-STRAVA - Most recent activity
+STRAVA - Favorite activities
 <div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="21222046843" data-style="standard" data-from-embed="false" data-token="nMxRZx8pJ5Ose3JdWBO4eNRjpwxMWlBmopTd8KBOT6Y"></div><script src="https://strava-embeds.com/embed.js"></script>
