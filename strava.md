@@ -12,7 +12,7 @@ STRAVA - Best Efforts (400m - 30K)
   </tr>
   <tr>
     <td>400m</td>
-    <td>00:01:28</td>
+    <td>00:01:28 - 4:39/km</td>
   </tr>
   <tr>
     <td>1/2 mile</td>
