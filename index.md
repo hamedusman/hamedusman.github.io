@@ -11,7 +11,7 @@ keywords: hanedusman, hamed usman, hamed, usman, operations management, supply c
  </div>
   <div class="mytxt">Hamed Usman
                     <br>usmanh@slu.edu
-                    <br><img src="../assets/linkedin.svg" alt="LinkedIn" width="20" height="20" <a href="https://www.linkedin.com/in/hamedusman"></a> <img src="../assets/strava.svg" width="20" height="20">
+                    <br><a href="https://www.linkedin.com/in/hamedusman"><img src="../assets/linkedin.svg" alt="LinkedIn" width="20" height="20"></a> <img src="../assets/strava.svg" width="20" height="20">
  
   </div>
 </div>
