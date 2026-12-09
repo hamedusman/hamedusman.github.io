@@ -8,7 +8,7 @@ STRAVA - Best Efforts (400m - 30K)
 <table>
   <tr>
     <th>DISTANCE</th>
-    <th>TIME (HH:MM:SS)</th>
+    <th>HH:MM:SS - PACE</th>
   </tr>
   <tr>
     <td>400m</td>
