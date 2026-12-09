@@ -60,7 +60,7 @@ STRAVA - Best Efforts (400m - 30K)
   </tr>
   <tr>
     <td>Full-Marathon</td>
-    <td>00:00:00</td>
+    <td>00:00:00 - 0'00"/KM</td>
   </tr>
 </table>
 
