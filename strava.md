@@ -12,51 +12,51 @@ STRAVA - Best Efforts (400m - 30K)
   </tr>
   <tr>
     <td>400m</td>
-    <td>00:01:28 - 4:39/km</td>
+    <td>00:01:28 - 4'39"/KM</td>
   </tr>
   <tr>
     <td>1/2 mile</td>
-    <td>00:03:14</td>
+    <td>00:03:14 - 4'34"/KM</td>
   </tr>
     <tr>
     <td>1K</td>
-    <td>00:04:03</td>
+    <td>00:04:03 - 4'39"/KM</td>
   </tr>
     <tr>
     <td>1 mile</td>
-    <td>00:06:41</td>
+    <td>00:06:41 - 4'18"/KM</td>
   </tr>
     <tr>
     <td>2 mile</td>
-    <td>00:13:33</td>
+    <td>00:13:33 - 4'18"/KM</td>
   </tr>
     <tr>
       <td>5K</td>
-    <td>00:21:26</td>
+    <td>00:21:26 - 4'18"/KM</td>
   </tr>
     <tr>
     <td>10K</td>
-    <td>00:44:10</td>
+    <td>00:44:10 - 4'25"/KM</td>
   </tr>
    <tr>
     <td>15K</td>
-    <td>01:08:19</td>
+    <td>01:08:19 - 4'39"/KM</td>
   </tr>
   <tr>
     <td>10 mile</td>
-    <td>01:13:21</td>
+    <td>01:13:21 - 4'39"/KM</td>
   </tr>
   <tr>
     <td>20K</td>
-    <td>01:32:33</td>
+    <td>01:32:33 - 4'39"/KM</td>
   </tr>
   <tr>
     <td>Half-Marathon</td>
-    <td>01:37:43</td>
+    <td>01:37:43 - 4'39"/KM</td>
   </tr>
   <tr>
     <td>30K</td>
-    <td>02:27:43</td>
+    <td>02:27:43 - 4'56"/KM</td>
   </tr>
   <tr>
     <td>Full-Marathon</td>
