@@ -115,11 +115,10 @@ TEACHING
         #cc-chart .row { display: flex; align-items: center; margin-bottom: 6px; }
         #cc-chart .lbl { width: 72px; padding-right: 12px; text-align: right; flex-shrink: 0; white-space: nowrap; }
         #cc-chart .trk { flex: 1; height: 1em; background: repeating-linear-gradient(90deg, #efefef 0 1px, transparent 1px 12.5%); border-right: 1px solid #efefef; }
-        #cc-chart .bar { height: 100%; background: #1a1a1a; }
-        #cc-chart .bar:hover { background: #1a1a1a; }
+        #cc-chart .bar { height: 100%; background: #4d4d4d; }
+        #cc-chart .bar:hover { background: #2d2d2d; }
         #cc-chart .axs { display: flex; justify-content: space-between; margin: 4px 0 0 84px; }
        </style>
-        <div class="hdr">Course Code</div>
          <div class="rows"></div>
           <div class="axs"></div>
            <script>
