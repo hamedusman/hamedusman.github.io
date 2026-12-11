@@ -11,7 +11,7 @@ keywords: hanedusman, hamed usman, hamed, usman, operations management, supply c
  </div>
   <div class="mytxt">Hamed Usman
                     <br>usmanh@slu.edu
-                    <br><a href="https://hamedusman.github.io/strava"><img src="../assets/strava.svg" width="20" height="20" title="Strava"></a> <a href="https://public.tableau.com/app/profile/hamedusman/vizzes"><img src="../assets/tableau.svg" width="20" height="20" title="Tableau"></a> <a href="https://www.linkedin.com/in/hamedusman"><img src="../assets/linkedin.svg" width="20" height="20" title="LinkedIn"></a>
+                    <br>Let's connect on <a href="https://hamedusman.github.io/strava"><img src="../assets/strava.svg" width="20" height="20" title="Strava"></a> <a href="https://public.tableau.com/app/profile/hamedusman/vizzes"><img src="../assets/tableau.svg" width="20" height="20" title="Tableau"></a> <a href="https://www.linkedin.com/in/hamedusman"><img src="../assets/linkedin.svg" width="20" height="20" title="LinkedIn"></a>
  
   </div>
 </div>
