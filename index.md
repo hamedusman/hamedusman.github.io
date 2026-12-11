@@ -107,7 +107,8 @@ TEACHING
       <li>SCM 201 Introduction to Procurement Management (Spring 2026)</li>
       <li>QTM 110 Business Statistics (Fall 2024; Spring 2024; undergraduate level)</li>
       <li>SCM 101 Introduction to SCM (Fall 2025, 2024, 2023; Spring 2026, 2025, 2024, 2023)</li>
-     div id="cc-chart">
+     
+      div id="cc-chart">
        <style>
         #cc-chart { max-width: 960px; margin: 24px auto; font: inherit; color: inherit; background: transparent; }
         #cc-chart .hdr { margin: 0 0 10px 84px; font-weight: 600; }
