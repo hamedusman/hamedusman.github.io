@@ -107,7 +107,6 @@ TEACHING
       <li>SCM 201 Introduction to Procurement Management (Spring 2026)</li>
       <li>QTM 110 Business Statistics (Fall 2024; Spring 2024; undergraduate level)</li>
       <li>SCM 101 Introduction to SCM (Fall 2025, 2024, 2023; Spring 2026, 2025, 2024, 2023)</li>
-     </ol>
       <div id="cc-chart">
        <style>
         #cc-chart { max-width: 960px; margin: 24px auto; font: inherit; color: inherit; background: transparent; }
@@ -116,7 +115,7 @@ TEACHING
         #cc-chart .lbl { width: 72px; padding-right: 12px; text-align: right; flex-shrink: 0; white-space: nowrap; }
         #cc-chart .trk { flex: 1; height: 1em; background: repeating-linear-gradient(90deg, #efefef 0 1px, transparent 1px 12.5%); border-right: 1px solid #efefef; }
         #cc-chart .bar { height: 100%; background: #4d4d4d; }
-        #cc-chart .bar:hover { background: #2d2d2d; }
+        #cc-chart .bar:hover { background: #D3D3D3; }
         #cc-chart .axs { display: flex; justify-content: space-between; margin: 4px 0 0 84px; }
        </style>
          <div class="rows"></div>
@@ -132,6 +131,7 @@ TEACHING
              })();
            </script>
         </div>
+  </ol>
  </ul>
 
 
