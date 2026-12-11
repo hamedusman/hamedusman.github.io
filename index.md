@@ -108,7 +108,33 @@ TEACHING
       <li>QTM 110 Business Statistics (Fall 2024; Spring 2024; undergraduate level)</li>
       <li>SCM 101 Introduction to SCM (Fall 2025, 2024, 2023; Spring 2026, 2025, 2024, 2023)</li>
      </ol>
+      <div id="cc-chart">
+       <style>
+        #cc-chart { max-width: 960px; margin: 24px auto; font: inherit; color: inherit; background: transparent; }
+        #cc-chart .hdr { margin: 0 0 10px 84px; font-weight: 600; }
+        #cc-chart .row { display: flex; align-items: center; margin-bottom: 6px; }
+        #cc-chart .lbl { width: 72px; padding-right: 12px; text-align: right; flex-shrink: 0; white-space: nowrap; }
+        #cc-chart .trk { flex: 1; height: 1em; background: repeating-linear-gradient(90deg, #efefef 0 1px, transparent 1px 12.5%); border-right: 1px solid #efefef; }
+        #cc-chart .bar { height: 100%; background: #1a1a1a; }
+        #cc-chart .bar:hover { background: #1a1a1a; }
+        #cc-chart .axs { display: flex; justify-content: space-between; margin: 4px 0 0 84px; }
+       </style>
+        <div class="hdr">Course Code</div>
+         <div class="rows"></div>
+          <div class="axs"></div>
+           <script>
+            (() => {
+             const el = document.getElementById("cc-chart");
+             const data = [["SCM 421",8],["SCM 101",8],["SCM 707",6],["SCM 701",4],["SCM 714",2],["SCM 631",2],["SCM 201",2],["QTM 110",2],["SCM 320",1]];
+             el.querySelector(".rows").innerHTML = data.map(([c, v]) =>
+             `<div class="row"><span class="lbl">${c}</span><div class="trk"><div class="bar" style="width:${v*12.5}%" title="${c}: ${v}"></div></div></div>`
+             ).join("");
+             el.querySelector(".axs").innerHTML = [0,1,2,3,4,5,6,7,8].map(n => `<span>${n}</span>`).join("");
+             })();
+           </script>
+        </div>
  </ul>
+
 
 PROJECTS
 
