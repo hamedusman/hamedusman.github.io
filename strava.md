@@ -69,6 +69,9 @@ STRAVA - Best Efforts (400m - 30K)
 <hr class="solid">
 
 STRAVA - My Activities (selected)
+
+<div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="21405504404" data-style="standard" data-from-embed="false" data-token="WpZ3mB1a_C3kU0EraoS3PHlq3kBqf4_iMN3nsEUMwYg"></div><script src="https://strava-embeds.com/embed.js"></script>
+
 <div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="21374261047" data-style="standard" data-from-embed="false" data-token="_y1SdTLSFpMTvV_SwaqAzkkUPJ9qMstgEktDv-jJ2o0"></div><script src="https://strava-embeds.com/embed.js"></script>
 
 <div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="21327082481" data-style="standard" data-from-embed="false" data-token="PJ7yLxmXiJ0ZImHAinwdj2BIVJYHqxWbWJ4D8hF2Uq4"></div><script src="https://strava-embeds.com/embed.js"></script>
