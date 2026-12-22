@@ -12,26 +12,6 @@ STRAVA - Best Efforts (400m - 30K)
     <th>DISTANCE</th>
     <th>HH:MM:SS - PACE</th>
   </tr>
-  <tr>
-    <td>400m</td>
-    <td><a href="https://www.strava.com/activities/21029921007/best-efforts">00:01:28</a> - 4'39"/KM</td>
-  </tr>
-  <tr>
-    <td>1/2 mile</td>
-    <td><a href="https://www.strava.com/activities/20171705913/best-efforts">00:03:14</a> - 4'34"/KM</td>
-  </tr>
-    <tr>
-    <td>1K</td>
-    <td><a href="https://www.strava.com/activities/21029921007/best-efforts">00:04:03</a> - 4'39"/KM</td>
-  </tr>
-    <tr>
-    <td>1 mile</td>
-    <td><a href="https://www.strava.com/activities/20583607829/best-efforts">00:06:41</a> - 4'18"/KM</td>
-  </tr>
-    <tr>
-    <td>2 mile</td>
-    <td><a href="https://www.strava.com/activities/20583607829/best-efforts">00:13:33</a> - 4'18"/KM</td>
-  </tr>
     <tr>
       <td>5K</td>
     <td><a href="https://www.strava.com/activities/20583607829/best-efforts">00:21:26</a> - 4'18"/KM</td>
