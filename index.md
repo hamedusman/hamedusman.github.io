@@ -188,13 +188,11 @@ SERVICE
     </ol>
  </ul>
 
- 
+PERSONAL ACHIEVEMENTS 
  <ul style="list-style-type:none;">
-  Richard A. Chaifetz School of Business, Saint Louis University, Saint Louis, MO, USA
+  Running
    <ol>
-    <li>President, Council of SCM Professionals (CSCMP), SLU Roundtable (April 2018 - May 2019)</li>
-    <li>Student board member, Dean’s Student Advisory Board (August 2018 - May 2019)</li>
-    <li>International students ambassador, Office of International Services (January 2018 - December 2018)</li>
+    <li>Finisher - IRC Capital Half Marathon 2026, Islamabad, PK</li>
     </ol>
  </ul>
 
