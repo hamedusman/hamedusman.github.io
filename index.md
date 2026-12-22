@@ -191,9 +191,9 @@ SERVICE
 PERSONAL ACHIEVEMENTS 
  <ul style="list-style-type:none;">
   Running
-   <ol>
+   <ul>
     <li>Finisher - IRC Capital Half Marathon 2026, Islamabad, PK</li>
-    </ol>
+    </ul>
  </ul>
 
 SKILLS
