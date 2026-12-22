@@ -66,7 +66,7 @@ ACADEMIC EXPERIENCE
 <ul style="list-style-type:none;">
  Richard A. Chaifetz School of Business, Saint Louis University (SLU), Saint Louis, MO, USA
   <ul style="list-style-type:square;">
-   <li>Junior Researcher, SCM, Center for Supply Chain Excellence</li>
+   <li>Junior Researcher, SCM, Center for Supply Chain Excellence (2019 - 2022)</li>
   </ul>
 </ul>
 
