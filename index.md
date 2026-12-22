@@ -62,6 +62,11 @@ ACADEMIC EXPERIENCE
   <ul style="list-style-type:square;">
    <li>Senior Lecturer, SCM, Department of Management Sciences (2023 - present)</li>
   </ul>
+<ul style="list-style-type:none;">
+ Richard A. Chaifetz School of Business, Saint Louis University (SLU), Saint Louis, MO, USA
+  <ul style="list-style-type:square;">
+   <li>Junior Researcher, SCM, Center for Supply Chain Excellence</li>
+  </ul>
 </ul>
 
 RESEARCH
