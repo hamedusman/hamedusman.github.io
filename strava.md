@@ -58,4 +58,6 @@ STRAVA - My Activities (selected)
 
 <div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="21078730017" data-style="standard" data-from-embed="false" data-token="N-QtzJiJ_TVTuYDwEXhTQgCwArTSvEfdwEkkILzC6c0"></div><script src="https://strava-embeds.com/embed.js"></script>
 
+<div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="20530576902" data-style="standard" data-from-embed="false" data-token="zsc155DCNg4_RahKzZu7xv6oHi1fPejlBFh_FwptDJ8"></div><script src="https://strava-embeds.com/embed.js"></script>
+
 
