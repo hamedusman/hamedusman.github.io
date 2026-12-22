@@ -6,7 +6,7 @@ keywords: hanedusman, hamed usman, hamed, usman, operations management, supply c
 ---
 View my profile <a href="https://www.strava.com/athletes/hu11"><img src="../assets/strava.svg" width="40" height="40" title="Strava" style="border: 0.5px solid #D3D3D3;"></a>
 
-STRAVA - Best Efforts (400m - 30K)
+STRAVA - Best Efforts (5K - 30K)
 <table>
   <tr>
     <th>DISTANCE</th>
